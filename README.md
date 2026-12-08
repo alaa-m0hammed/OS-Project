@@ -1,4 +1,4 @@
-# 🚀 Operating Systems Project – Round Robin CPU Scheduling (Python)
+#  Operating Systems Project – Round Robin CPU Scheduling (Python)
 
 This project is an implementation of the **Round Robin (RR) CPU Scheduling Algorithm** using **Python**, designed to simulate how operating systems manage CPU time sharing between multiple processes in a fair and efficient manner.
 
@@ -6,7 +6,7 @@ The program allows user-defined inputs and accurately calculates all important s
 
 ---
 
-## 🧠 Project Overview
+##  Project Overview
 
 Round Robin scheduling is a **preemptive CPU scheduling algorithm** widely used in **time-sharing operating systems**.  
 Each process is assigned a fixed **time quantum**, and the CPU switches between processes to ensure fairness.
@@ -37,7 +37,7 @@ This project simulates that behavior step by step.
 
 ---
 
-## ⚙️ Key Features
+##  Key Features
 
 - Python-based simulation of Round Robin scheduling  
 - Accurate handling of **arrival times**  
@@ -47,7 +47,7 @@ This project simulates that behavior step by step.
 
 ---
 
-## 📊 Concepts Applied
+## Concepts Applied
 
 - CPU Scheduling Algorithms  
 - Round Robin Scheduling  
@@ -57,13 +57,13 @@ This project simulates that behavior step by step.
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python 3  
 
 ---
 
-## ▶️ How to Run the Project
+##  How to Run the Project
 
 1. Clone the repository:
    ```bash
